@@ -10,4 +10,4 @@ For the fourth prototype I wanted to go different and try a 2D game. My hypothes
 - 
 
 # Reflection on Results of Play-Tests
-My hypothesis was not as successful as I would have imagined. The players seemed quite frustrated after the third or fourth attempt, and begged me to tell them how the movement mechanics work. This went against my hypothesis of them finding the movement themselves through attempts. 
+My hypothesis was not as successful as I would have imagined. The players seemed quite frustrated after the third or fourth attempt, and begged me to tell them how the movement mechanics work. This went against my hypothesis of them finding the movement themselves through attempts. I also noticed that the player would often press the wrong keys signifying...
