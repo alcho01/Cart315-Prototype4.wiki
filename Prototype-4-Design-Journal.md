@@ -17,8 +17,7 @@ The funny thing about watching the playtesters play is that they had more diffic
 
 If I were to continue with this prototype, I would make the movement less "glitchy" and introduce levels to understand the mechanics of jumping, flipping, walking, and balancing. Another idea would be to include a timer that calculates how long it takes to complete a level, therefore, giving players a chance to speedrun through levels once they master the mechanics. 
 
-References:
-
+# References
 QWOP Unity
 https://www.youtube.com/watch?v=9VOuLlezCPU&t=565s&ab_channel=UnofficialGames
 
