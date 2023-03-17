@@ -16,3 +16,11 @@ My hypothesis was not as successful as I would have imagined. The players seemed
 The funny thing about watching the playtesters play is that they had more difficulty with the first level than the second and third levels. They grasped onto the idea of flipping where it boosts their character into a a forward and upward direction.
 
 If I were to continue with this prototype, I would make the movement less "glitchy" and introduce levels to understand the mechanics of jumping, flipping, walking, and balancing. Another idea would be to include a timer that calculates how long it takes to complete a level, therefore, giving players a chance to speedrun through levels once they master the mechanics. 
+
+References:
+
+QWOP Unity
+https://www.youtube.com/watch?v=9VOuLlezCPU&t=565s&ab_channel=UnofficialGames
+
+Distance Based Score System
+https://www.youtube.com/watch?v=ol8-1XHpTs0&ab_channel=Undalord
